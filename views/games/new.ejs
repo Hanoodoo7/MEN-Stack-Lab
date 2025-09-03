@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <title>Create a Game</title>
+  </head>
+
+<body class="form-page">
+  <h1 class="all-game-title ">Create a New Game!</h1>
+  <form action="/games" method="POST">
+    <label for="title">Game Title:</label>
+    <input type="text" name="title" id="title" required />
+
+    <label for="publisher">Publisher:</label>
+    <input type="text" name="publisher" id="publisher" placeholder="e.g. Medical, IT Services" required />
+
+    <label for="rating">Rating:</label>
+    <input type="text" name="rating" id="rating" required />
+    
+    <label for="price">Price:</label>
+    <input type="number" name="price" id="price" placeholder="+973-1234-5678" />
+    
+    <label for="description">Description:</label>
+    <textarea name="description" id="description" rows="4"></textarea>
+
+    <button type="submit">Add Game</button>
+    <a class="back-link" href="/games/">Back to Games</a>
+  </form>
+
+
+</body>
+</html>

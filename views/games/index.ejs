@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <title>Games Index</title>
+  </head>
+<body class="form-page">
+    <h1 class="all-game-title">All Games</h1>
+  
+
+    		<ul>
+			<% games.forEach(game => { %>
+			<li>
+				<h2>
+					<a href="/games/<%= game._id %>"><%= game.title %></a>
+				</h2>
+				<p><strong>Publisher:</strong> <%= game.publisher %></p>
+				<p><strong>Rating:</strong> <%= game.rating %></p>
+				<p><strong>Price:</strong> <%= game.price %></p>
+				<p><strong>Description:</strong> <%= game.description %></p>
+				<hr />
+			</li>
+			<% }) %>
+                <div class="index-header-div">
+      <a class="add-game" href="/games/new">Add Game</a>
+    </div>
+
+		</ul>
+  
+
+
+
+
+
+  
+  </body>
+</html>

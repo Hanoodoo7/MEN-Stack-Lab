@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <title><%= game.title %></title>
+  </head>
+<body class="form-page">
+    <h1><%= game.title %></h1>
+
+				<p><strong>Publisher:</strong> <%= game.publisher %></p>
+				<p><strong>Rating:</strong> <%= game.rating %></p>
+				<p><strong>Price:</strong> <%= game.price %></p>
+				<p><strong>Description:</strong> <%= game.description %></p>
+		
+    <a href="/games">
+      <div>Back to All Games</div>
+    </a>
+
+    <div class="actions">
+        <form class="delete-form" action="/games/<%=game._id%>?_method=DELETE" method="POST">
+          <button class="delete-button" type="submit">Delete <%= game.title %></button>
+        </form>
+
+    <a class="edit-link" href="/games/<%= game._id %>/edit">
+        <div class="edit-text">Edit <%= game.title %></div>
+    </a>
+    </div>
+
+  </body>
+</html>
